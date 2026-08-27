@@ -1,0 +1,21 @@
+.venv/
+cache/
+models/
+outputs/
+output/
+reports/
+logs/
+tmp/
+.idea/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Device-specific calibration generated on each computer.
+configs/camera_intrinsics_phase2a.json
+
+# Local packages and editor artifacts.
+*.zip
+*.7z
+*.log
+.DS_Store
